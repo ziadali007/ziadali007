@@ -1,16 +1,44 @@
-## Hi there 👋
+## Hey There 👋
+I'm Ziad Ali Mohamed — Backend Developer (.NET / ASP.NET Core)
 
-<!--
-**ziadali007/ziadali007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 Cairo, Egypt | 🌍 Open to Remote & On-Site Opportunities
 
-Here are some ideas to get you started:
+I’m a **results-driven Backend Developer** specializing in **ASP.NET Core** and **scalable backend systems**. I build **production-ready APIs**, design **clean architectures**, and deliver **secure, high-performance solutions** that scale. I focus on **code quality, system reliability, and real business impact**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Why Hire Me?
+
+✅ Strong hands-on experience with **ASP.NET Core & Web APIs**  
+✅ Proven ability to design **clean, maintainable architectures**  
+✅ Built **microservices-based systems** with Docker & API Gateways  
+✅ Security-focused: **JWT, Role-Based Authorization, API Protection**  
+✅ Solid database design & optimization with **SQL Server**  
+✅ Comfortable owning backend features end-to-end
+
+---
+
+## Core Technical Stack
+
+### Backend
+- **C# | ASP.NET Core | Web API | MVC**
+- **Entity Framework Core**
+- **Microservices Architecture**
+- **RESTful APIs**
+
+### Databases & Caching
+- **SQL Server**
+- **Redis**
+
+### DevOps & Tools
+- **Docker**
+- **Git & GitHub**
+- **Azure**
+- **RabbitMQ**
+
+### Architecture & Best Practices
+- Clean Architecture & Onion Architecture
+- SOLID Principles
+- Repository & Unit of Work Patterns
+- Specification Pattern
+- Agile Development
